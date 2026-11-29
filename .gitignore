@@ -1,8 +1,5 @@
-__pycache__/
-*.py[cod]
 .venv/
-data/
-models/
-.vscode/
-.DS_Store
-Thumbs.db
+__pycache__/
+*.pyc
+data/raw/
+data/processed/

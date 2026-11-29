@@ -1,0 +1,19 @@
+eval,features,model,f1_grouped_minus_random,grouped_higher_in,n_seeds
+phiusiil_grouped_test,full,DT,0.0000 ± 0.0000,2,7
+phiusiil_grouped_test,full,LR,0.0000 ± 0.0000,0,7
+phiusiil_grouped_test,full,RF,-0.0000 ± 0.0000,1,7
+phiusiil_grouped_test,host,DT,0.0002 ± 0.0004,2,7
+phiusiil_grouped_test,host,LR,-0.0000 ± 0.0000,0,7
+phiusiil_grouped_test,host,RF,-0.0006 ± 0.0010,1,7
+urlphish_all,full,DT,0.0000 ± 0.0000,3,7
+urlphish_all,full,LR,0.0000 ± 0.0000,0,7
+urlphish_all,full,RF,0.0001 ± 0.0003,1,7
+urlphish_all,host,DT,0.0002 ± 0.0024,1,7
+urlphish_all,host,LR,0.0000 ± 0.0000,1,7
+urlphish_all,host,RF,0.0003 ± 0.0034,3,7
+urlphish_no_domain_overlap,full,DT,0.0000 ± 0.0000,3,7
+urlphish_no_domain_overlap,full,LR,0.0000 ± 0.0000,0,7
+urlphish_no_domain_overlap,full,RF,0.0001 ± 0.0003,1,7
+urlphish_no_domain_overlap,host,DT,-0.0018 ± 0.0087,1,7
+urlphish_no_domain_overlap,host,LR,0.0000 ± 0.0000,1,7
+urlphish_no_domain_overlap,host,RF,0.0078 ± 0.0132,4,7
